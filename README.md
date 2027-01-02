@@ -10,15 +10,9 @@
 
 Нужен Mac с чипом Apple и macOS 26 или новее.
 
-## Как открыть приложение в первый раз
+## Установка
 
-Приложение пока не заверено у Apple, поэтому при первом запуске macOS покажет предупреждение. Что делать:
-
-1. Откройте скачанный файл и перетащите «Секунду в день» в папку «Программы».
-2. Запустите приложение. В предупреждении нажмите «Готово», а не «В Корзину».
-3. Откройте Системные настройки → «Конфиденциальность и безопасность», прокрутите вниз и нажмите «Открыть всё равно». Подтвердите ещё раз.
-
-Это нужно только один раз.
+Откройте скачанный файл и перетащите «Секунду в день» в папку «Программы». Приложение подписано и проверено Apple.
 
 ## Ваши видео
 
@@ -36,15 +30,9 @@ Shoot on your iPhone, and the Mac app turns those seconds into a film. Free.
 
 Requires a Mac with Apple silicon and macOS 26 or later.
 
-## Opening the app for the first time
+## Installation
 
-The app isn't notarized by Apple yet, so macOS shows a warning on first launch:
-
-1. Open the downloaded file and drag the app to the Applications folder.
-2. Launch the app. In the warning, click “Done”, not “Move to Trash”.
-3. Open System Settings → Privacy & Security, scroll down and click “Open Anyway”. Confirm once more.
-
-You only need to do this once.
+Open the downloaded file and drag the app to the Applications folder. Its name there is in Russian: «Секунда в день». The app is signed and notarized by Apple.
 
 ## Your videos
 
